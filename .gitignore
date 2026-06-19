@@ -1,0 +1,7 @@
+# Ignore everything
+/*
+
+# Except the showcase page
+!/心情副本-创意方案展示.html
+!/index.html
+!/.gitignore
